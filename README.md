@@ -55,7 +55,7 @@ B.E. Computer Science and Engineering graduate (2024), with hands-on project exp
 
 ## Connect with me
 
-[GitHub](https://github.com/praveenkumardtp) · [LinkedIn](https://linkedin.com/in/mrpraveenkumar) · [Portfolio](https://praveenwebportfolio.netlify.app)
+[GitHub](https://github.com/praveenkumardtp) · [LinkedIn](https://linkedin.com/in/mrpraveenkumar) · [Portfolio](https://praveenkumardtp.github.io/portfolio/)
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1829,100:2563EB&height=90&section=footer" alt="" />
