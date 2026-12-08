@@ -5,12 +5,14 @@
 
 ## About me
 
-Computer Science graduate and aspiring software developer interested in building practical full-stack applications, backend services and AI-powered tools.
+B.E. Computer Science and Engineering graduate (2024), with hands-on project experience in Java full-stack development, backend systems, database configuration and edge-cloud computing.
 
 - Focus: Java, Spring Boot, REST APIs and databases
 - Exploring: AI-powered applications and scalable systems
 - Open to entry-level software development opportunities
-- Based in India
+- Based in Vellore, Tamil Nadu, India
+- Java Full Stack Development training at QSpiders (Dec 2025 – Dec 2026)
+- Interested in systems engineering and high-throughput computing
 
 ## Technical skills
 
@@ -37,6 +39,13 @@ Computer Science graduate and aspiring software developer interested in building
 | [Driver Drowsiness Detection](https://github.com/praveenkumardtp/driver-drowsiness-demo) | Computer vision-based driver safety project |
 | [Banking Management System](https://github.com/praveenkumardtp/banking-management-system) | Banking management application |
 
+## Training & experience
+
+- **QSpiders** — Java Full Stack Development (2025–2026)
+- **Zetheta Algorithms** — Software Engineering Project Work / Externship (2026)
+- **Codebind Technologies** — Web Development Internship (2023)
+- **Kingston Engineering College** — B.E. Computer Science and Engineering (2024)
+
 ## GitHub activity
 
 <div align="center">
@@ -46,7 +55,7 @@ Computer Science graduate and aspiring software developer interested in building
 
 ## Connect with me
 
-[GitHub](https://github.com/praveenkumardtp) · [Portfolio repository](https://github.com/praveenkumardtp/web-Portfolio)
+[GitHub](https://github.com/praveenkumardtp) · [LinkedIn](https://linkedin.com/in/mrpraveenkumar) · [Portfolio](https://praveenwebportfolio.netlify.app)
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1829,100:2563EB&height=90&section=footer" alt="" />
