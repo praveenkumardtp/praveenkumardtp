@@ -1,16 +1,53 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1829,100:2563EB&height=210&section=header&text=Praveenkumar%20T&fontSize=42&fontColor=ffffff&desc=Java%20Full%20Stack%20Developer&descAlignY=70" alt="Praveenkumar T — Java Full Stack Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=2563EB&center=true&vCenter=true&width=440&lines=Java+Full+Stack+Developer;Backend+Development;Exploring+AI+and+Web+Technologies" alt="Developer interests" />
+</div>
 
-<!--
-**praveenkumardtp/praveenkumardtp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+Computer Science graduate and aspiring software developer interested in building practical full-stack applications, backend services and AI-powered tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Focus: Java, Spring Boot, REST APIs and databases
+- Exploring: AI-powered applications and scalable systems
+- Open to entry-level software development opportunities
+- Based in India
+
+## Technical skills
+
+**Languages:** Java, Python, JavaScript, SQL
+
+**Frontend:** HTML, CSS, React
+
+**Backend:** Spring Boot, REST APIs
+
+**Databases:** MySQL, PostgreSQL
+
+**Tools:** Git, GitHub, Maven, VS Code
+
+<img src="https://skillicons.dev/icons?i=java,spring,python,js,html,css,react,mysql,postgres,git,github,maven,vscode&perline=7" alt="Technology stack" />
+
+## Featured projects
+
+| Project | Description |
+| --- | --- |
+| [FreeAIStudio](https://github.com/praveenkumardtp/FreeAIStudio) | AI-powered creative tools |
+| [HTTPE](https://github.com/praveenkumardtp/HTTPE) | High Throughput Transaction Processing Engine project |
+| [JobWay](https://github.com/praveenkumardtp/JobWay) | Job and career application project |
+| [Edge-Cloud Object Detection](https://github.com/praveenkumardtp/Real-Time-Object-Detection-Edge-Cloud-Collaboration-demo) | Smart video surveillance project |
+| [Driver Drowsiness Detection](https://github.com/praveenkumardtp/driver-drowsiness-demo) | Computer vision-based driver safety project |
+| [Banking Management System](https://github.com/praveenkumardtp/banking-management-system) | Banking management application |
+
+## GitHub activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=praveenkumardtp&show_icons=true&theme=transparent&hide_border=true" alt="GitHub statistics" />
+  <img src="https://streak-stats.demolab.com?user=praveenkumardtp&theme=transparent&hide_border=true" alt="Contribution streak" />
+</div>
+
+## Connect with me
+
+[GitHub](https://github.com/praveenkumardtp) · [Portfolio repository](https://github.com/praveenkumardtp/web-Portfolio)
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1829,100:2563EB&height=90&section=footer" alt="" />
+</div>
